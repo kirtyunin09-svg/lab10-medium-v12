@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Время отклика нескольких серверов | Промисы (средний уровень)</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="container__title">Измерение времени отклика серверов</h1>
+        <p class="container__subtitle">Вариант 12 — средний уровень</p>
+
+        <section class="panel">
+            <h2 class="panel__title">1. Параллельное измерение (Promise.all)</h2>
+            <button class="btn" id="btn-all">Измерить все серверы</button>
+            <div class="output" id="output-all"></div>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">2. Таймаут (Promise.race)</h2>
+            <button class="btn" id="btn-race">Измерить с таймаутом 0,5 с</button>
+            <div class="output" id="output-race"></div>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">3. Частичные ошибки (Promise.allSettled)</h2>
+            <button class="btn" id="btn-settled">Измерить (с ошибкой)</button>
+            <div class="output" id="output-settled"></div>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">4. Повторный запрос (retry)</h2>
+            <button class="btn" id="btn-retry">Измерить с retry</button>
+            <div class="output" id="output-retry"></div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>
